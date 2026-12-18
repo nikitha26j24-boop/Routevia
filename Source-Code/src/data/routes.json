@@ -1,0 +1,478 @@
+[
+  {
+    "id": "silk-road",
+    "name": "The Silk Road",
+    "tagline": "The transcontinental web linking East Asia to the Mediterranean",
+    "era": "c. 130 BCE – 1453 CE",
+    "type": "Both",
+    "regions": ["Asia", "Europe"],
+    "regionsCovered": "China, Central Asia, Persia, the Levant, and the Mediterranean Basin",
+    "distanceApprox": "~6,400 km (mainland corridor); ~15,000+ km with maritime branches",
+    "keyGoodsTraded": [
+      "Silk",
+      "Porcelain",
+      "Tea",
+      "Spices",
+      "Paper & Gunpowder",
+      "Jade",
+      "Glassware",
+      "Ferghana Horses"
+    ],
+    "culturalImpact": "Connected Han China, Persia, India, and the Mediterranean world into a shared exchange network. Carried Buddhism from India into China and Central Asia, spread Islam eastward, and transmitted transformative technologies including papermaking, block printing, the magnetic compass, and gunpowder while blending Hellenistic, Persian, and East Asian art.",
+    "challenges": [
+      "Taklamakan & Gobi deserts",
+      "High Pamir & Tian Shan mountain passes",
+      "Nomadic raids & banditry",
+      "Heavy regional tolls & shifting empires"
+    ],
+    "famousStops": [
+      {
+        "name": "Chang'an (Xi'an)",
+        "location": "Shaanxi, China",
+        "significance": "Imperial Han & Tang capital serving as the eastern starting point for silk caravans."
+      },
+      {
+        "name": "Dunhuang",
+        "location": "Gansu, China",
+        "significance": "Oasis gateway to the Taklamakan Desert, famous for the Mogao Buddhist cave libraries."
+      },
+      {
+        "name": "Kashgar",
+        "location": "Xinjiang, China",
+        "significance": "Vital bazaar crossroads where northern and southern Taklamakan routes converged."
+      },
+      {
+        "name": "Samarkand",
+        "location": "Uzbekistan",
+        "significance": "Sogdian merchant jewel of Central Asia renowned for paper mills, scholars, and tiled madrasas."
+      },
+      {
+        "name": "Merv",
+        "location": "Turkmenistan",
+        "significance": "Major oasis metropolis linking Central Asia to Persia and Khorasan."
+      },
+      {
+        "name": "Antioch / Constantinople",
+        "location": "Eastern Mediterranean",
+        "significance": "Western commercial termini distributing Asian luxury goods into Europe and North Africa."
+      }
+    ],
+    "quickQuiz": [
+      {
+        "id": "silk-q1",
+        "question": "Which Central Asian city was a famous Sogdian hub along the Silk Road known for scholarship and paper production?",
+        "options": ["Petra", "Samarkand", "Aquileia", "Timbuktu"],
+        "correctIndex": 1,
+        "explanation": "Samarkand (in modern Uzbekistan) thrived as a cosmopolitan Sogdian trading center and early hub of papermaking."
+      },
+      {
+        "id": "silk-q2",
+        "question": "Beyond silk and spices, which major Chinese inventions traveled westward along the Silk Road?",
+        "options": [
+          "Steam engine and telegraph",
+          "Papermaking, printing, compass, and gunpowder",
+          "Amber carving and bronze coinage",
+          "Camel saddles and aqueducts"
+        ],
+        "correctIndex": 1,
+        "explanation": "Papermaking, printing, the magnetic compass, and gunpowder all diffused across Eurasia via Silk Road networks."
+      }
+    ]
+  },
+  {
+    "id": "spice-route",
+    "name": "The Spice Route",
+    "tagline": "Oceanic sea lanes powered by monsoon winds across the Indian Ocean",
+    "era": "c. 2000 BCE – 17th Century CE",
+    "type": "Maritime",
+    "regions": ["Asia", "Africa", "Europe"],
+    "regionsCovered": "Maluku Islands (Indonesia), Southeast Asia, India, Arabian Sea, East Africa, Red Sea, and Europe",
+    "distanceApprox": "~15,000 – 24,000 km across connected maritime corridors",
+    "keyGoodsTraded": [
+      "Black Pepper",
+      "Cinnamon",
+      "Cloves",
+      "Nutmeg",
+      "Cardamom",
+      "Ginger",
+      "Cotton Textiles",
+      "Ivory"
+    ],
+    "culturalImpact": "Reshaped global cuisine, preservation, and medicine while turning port cities like Calicut, Malacca, and Aden into vibrant multicultural entrepôts. Mastery of Indian Ocean monsoon cycles accelerated celestial navigation, cartography, and eventually Europe's Age of Sail.",
+    "challenges": [
+      "Seasonal monsoon wind reversals",
+      "Open-ocean cyclones & coral reefs",
+      "Maritime piracy in narrow straits",
+      "Long voyages causing spoilage & scurvy"
+    ],
+    "famousStops": [
+      {
+        "name": "Maluku (Spice Islands)",
+        "location": "Eastern Indonesia",
+        "significance": "Original native source of precious cloves and nutmeg sought across Afro-Eurasia."
+      },
+      {
+        "name": "Malacca",
+        "location": "Malay Peninsula",
+        "significance": "Strategic strait port connecting the South China Sea and the Indian Ocean."
+      },
+      {
+        "name": "Calicut (Kozhikode)",
+        "location": "Kerala, India",
+        "significance": "Historic Malabar Coast emporium famed for black pepper and monsoon trade."
+      },
+      {
+        "name": "Aden & Hormuz",
+        "location": "Arabian Sea Gateways",
+        "significance": "Chokepoint ports funneling cargo into the Red Sea and Persian Gulf."
+      },
+      {
+        "name": "Alexandria",
+        "location": "Egypt",
+        "significance": "Mediterranean port where Indian Ocean spices transferred to Venetian and Genoese galleys."
+      },
+      {
+        "name": "Venice / Lisbon",
+        "location": "Southern Europe",
+        "significance": "European redistribution centers that grew immensely wealthy on spice monopolies."
+      }
+    ],
+    "quickQuiz": [
+      {
+        "id": "spice-q1",
+        "question": "What natural weather pattern dictated sailing schedules along the Indian Ocean Spice Route?",
+        "options": [
+          "Arctic jet streams",
+          "Seasonal monsoon winds",
+          "Mediterranean mistral gusts",
+          "El Niño snowstorms"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sailors timed outbound and return voyages around the predictable seasonal reversal of Indian Ocean monsoon winds."
+      },
+      {
+        "id": "spice-q2",
+        "question": "Which Indian port on the Malabar Coast was a premier hub for black pepper trade?",
+        "options": ["Calicut (Kozhikode)", "Sardis", "Dunhuang", "Gdansk"],
+        "correctIndex": 0,
+        "explanation": "Calicut on India's Malabar Coast was one of the world's foremost pepper and spice ports."
+      }
+    ]
+  },
+  {
+    "id": "incense-route",
+    "name": "The Incense Route",
+    "tagline": "Ancient camel caravan highways carrying sacred aromatics from Arabia",
+    "era": "c. 7th Century BCE – 2nd Century CE",
+    "type": "Land",
+    "regions": ["Asia", "Africa"],
+    "regionsCovered": "Southern Arabia (Oman & Yemen), Hejaz, Petra (Jordan), Egypt, and the Mediterranean",
+    "distanceApprox": "~2,000 – 3,400 km",
+    "keyGoodsTraded": [
+      "Frankincense",
+      "Myrrh",
+      "Balsam",
+      "Cassia",
+      "Gold",
+      "Pearls",
+      "Imported Indian Spices"
+    ],
+    "culturalImpact": "Supplied sacred resins burned in Egyptian, Greek, and Roman temples, burials, and medicine. Enriched South Arabian kingdoms and the Nabataeans, who carved Petra out of sandstone cliffs and engineered sophisticated desert cisterns and terraces.",
+    "challenges": [
+      "Extreme Arabian desert heat",
+      "Scarce water sources & distant oases",
+      "Blinding sandstorms",
+      "Nomadic raiders & heavy caravan tolls"
+    ],
+    "famousStops": [
+      {
+        "name": "Dhofar",
+        "location": "Southern Oman",
+        "significance": "Heartland of Boswellia sacra trees producing the finest ancient frankincense."
+      },
+      {
+        "name": "Shabwa",
+        "location": "Yemen",
+        "significance": "Capital of Hadhramaut where frankincense harvests were weighed, taxed, and dispatched."
+      },
+      {
+        "name": "Marib",
+        "location": "Yemen",
+        "significance": "Sabaean oasis city famed for its Great Dam and irrigated agricultural prosperity."
+      },
+      {
+        "name": "Dedan (Al-Ula)",
+        "location": "Northwestern Saudi Arabia",
+        "significance": "Lush canyon oasis offering vital water and resting grounds for camel caravans."
+      },
+      {
+        "name": "Petra",
+        "location": "Southern Jordan",
+        "significance": "Rock-cut Nabataean capital controlling the junction toward Syria and the Mediterranean."
+      },
+      {
+        "name": "Gaza",
+        "location": "Mediterranean Coast",
+        "significance": "Coastal port exporting Arabian aromatics by ship to Rome, Athens, and Alexandria."
+      }
+    ],
+    "quickQuiz": [
+      {
+        "id": "incense-q1",
+        "question": "Which rock-cut city in Jordan grew wealthy as a major Nabataean hub on the Incense Route?",
+        "options": ["Petra", "Susa", "Merv", "Malacca"],
+        "correctIndex": 0,
+        "explanation": "The Nabataeans turned Petra into a secure desert crossroads controlling incense distribution to the Mediterranean."
+      },
+      {
+        "id": "incense-q2",
+        "question": "What were the two signature aromatic resins traded along the Incense Route?",
+        "options": [
+          "Amber and tin",
+          "Frankincense and myrrh",
+          "Silk and porcelain",
+          "Cloves and nutmeg"
+        ],
+        "correctIndex": 1,
+        "explanation": "Frankincense and myrrh were prized across the ancient Mediterranean for religious rituals, perfumes, and medicine."
+      }
+    ]
+  },
+  {
+    "id": "trans-saharan-route",
+    "name": "Trans-Saharan Trade Route",
+    "tagline": "Caravans of gold, salt, and scholarship bridging West and North Africa",
+    "era": "c. 8th Century – 16th Century CE",
+    "type": "Land",
+    "regions": ["Africa"],
+    "regionsCovered": "West African Sahel (Ghana, Mali, Songhai) across the Sahara to Morocco, Tunisia, and Egypt",
+    "distanceApprox": "~2,500 – 4,000 km across desert corridors",
+    "keyGoodsTraded": [
+      "Alluvial Gold",
+      "Saharan Rock Salt",
+      "Ivory",
+      "Kola Nuts",
+      "Copper",
+      "Woven Textiles",
+      "Horses",
+      "Arabic Manuscripts"
+    ],
+    "culturalImpact": "Financed the great West African empires of Ghana, Mali, and Songhai. Transformed Timbuktu and Gao into renowned centers of Islamic learning, law, and manuscript preservation while integrating West Africa with Mediterranean trade.",
+    "challenges": [
+      "Vast waterless sand seas (ergs)",
+      "Extreme daytime heat & freezing nights",
+      "Shifting dunes obscuring landmarks",
+      "Caravan raids & scarce oasis supplies"
+    ],
+    "famousStops": [
+      {
+        "name": "Timbuktu",
+        "location": "Mali",
+        "significance": "Iconic Sahelian entrepôt near the Niger River famous for Sankore University and manuscripts."
+      },
+      {
+        "name": "Gao",
+        "location": "Mali",
+        "significance": "Bustling Niger bend trading capital of the Songhai Empire."
+      },
+      {
+        "name": "Taghaza",
+        "location": "Northern Mali",
+        "significance": "Harsh Saharan salt-mining settlement whose blocks of rock salt rivaled gold in value."
+      },
+      {
+        "name": "Sijilmasa",
+        "location": "Southeastern Morocco",
+        "significance": "Northern desert edge gateway connecting Saharan caravans with Maghreb markets."
+      },
+      {
+        "name": "Fez",
+        "location": "Morocco",
+        "significance": "North African cultural and scholarly city receiving gold and sending textiles southward."
+      },
+      {
+        "name": "Cairo",
+        "location": "Egypt",
+        "significance": "Eastern terminus famous for Mansa Musa's 1324 pilgrimage caravan of gold."
+      }
+    ],
+    "quickQuiz": [
+      {
+        "id": "sahara-q1",
+        "question": "Which pair of commodities formed the classic backbone of Trans-Saharan trade?",
+        "options": [
+          "Silk and porcelain",
+          "Gold and rock salt",
+          "Amber and furs",
+          "Cinnamon and cloves"
+        ],
+        "correctIndex": 1,
+        "explanation": "West Africa's abundant gold was exchanged for essential Saharan rock salt mined at sites like Taghaza."
+      },
+      {
+        "id": "sahara-q2",
+        "question": "Which Sahelian city became famous for both Trans-Saharan trade and thousands of scholarly manuscripts?",
+        "options": ["Timbuktu", "Carnuntum", "Sardis", "Dunhuang"],
+        "correctIndex": 0,
+        "explanation": "Timbuktu flourished as both a commercial meeting point and an intellectual center of West African scholarship."
+      }
+    ]
+  },
+  {
+    "id": "amber-road",
+    "name": "The Amber Road",
+    "tagline": "Prehistoric and Roman European corridor for 'Gold of the North'",
+    "era": "c. 16th Century BCE – 5th Century CE",
+    "type": "Land",
+    "regions": ["Europe"],
+    "regionsCovered": "Baltic Coast, Central European river valleys (Vistula & Danube), Alpine passes, and Northern Italy",
+    "distanceApprox": "~1,800 – 2,200 km",
+    "keyGoodsTraded": [
+      "Baltic Amber",
+      "Furs",
+      "Tin",
+      "Beeswax",
+      "Roman Glassware",
+      "Wine",
+      "Bronze & Silver Vessels"
+    ],
+    "culturalImpact": "Connected Bronze Age and Iron Age Baltic societies with Mycenaean Greece and Imperial Rome. Amber beads and carvings became elite symbols of status and healing in the Mediterranean, while trade stimulated early towns and fortresses across Central Europe.",
+    "challenges": [
+      "Dense temperate forests & boggy plains",
+      "Steep Alpine mountain passes",
+      "Harsh winter snow & frozen river crossings",
+      "Frontier conflicts along the Danube"
+    ],
+    "famousStops": [
+      {
+        "name": "Samland Coast",
+        "location": "Southeastern Baltic Sea",
+        "significance": "Richest natural source of fossilized Baltic amber washed ashore after storms."
+      },
+      {
+        "name": "Truso / Gdansk Area",
+        "location": "Northern Poland",
+        "significance": "Baltic estuary trading hub collecting raw amber for overland river journeys."
+      },
+      {
+        "name": "Kalisz / Wrocław",
+        "location": "Poland",
+        "significance": "Central European staging posts recorded in classical geography along the Vistula–Oder corridor."
+      },
+      {
+        "name": "Carnuntum",
+        "location": "Lower Austria",
+        "significance": "Major Roman legionary fortress and customs crossing on the Danube River."
+      },
+      {
+        "name": "Emona (Ljubljana)",
+        "location": "Slovenia",
+        "significance": "Strategic Alpine gateway bridging the Danube basin toward the Adriatic Sea."
+      },
+      {
+        "name": "Aquileia",
+        "location": "Northeastern Italy",
+        "significance": "Premier Roman amber-carving workshop city and Adriatic distribution port."
+      }
+    ],
+    "quickQuiz": [
+      {
+        "id": "amber-q1",
+        "question": "Which Roman city in northeastern Italy was famous for workshops carving raw Baltic amber?",
+        "options": ["Aquileia", "Aden", "Gaza", "Gao"],
+        "correctIndex": 0,
+        "explanation": "Aquileia served as the southern terminus of the Amber Road, turning raw Baltic resin into luxury Roman artifacts."
+      },
+      {
+        "id": "amber-q2",
+        "question": "Which major European river did the Amber Road cross at the Roman fortress of Carnuntum?",
+        "options": ["The Nile", "The Danube", "The Indus", "The Niger"],
+        "correctIndex": 1,
+        "explanation": "Carnuntum guarded a crucial crossing of the Danube River in modern Austria."
+      }
+    ]
+  },
+  {
+    "id": "royal-road",
+    "name": "The Royal Road",
+    "tagline": "Achaemenid Persia's engineered imperial highway and courier network",
+    "era": "c. 5th Century BCE (Achaemenid Empire)",
+    "type": "Land",
+    "regions": ["Asia"],
+    "regionsCovered": "Western Asia: Susa (Southwestern Iran), Mesopotamia, Assyria, and Anatolia to Sardis (Western Turkey)",
+    "distanceApprox": "~2,699 km (1,677 miles)",
+    "keyGoodsTraded": [
+      "Imperial Dispatches",
+      "Silver & Gold Bullion",
+      "Fine Textiles & Dyes",
+      "Spices",
+      "Grain",
+      "Ceramics"
+    ],
+    "culturalImpact": "Demonstrated how state-funded roads, 111 guarded waystations, and mounted relay couriers (angarium) could compress a 90-day march into roughly a week. Unified diverse Persian satrapies administratively and inspired Herodotus's famous tribute to relentless couriers.",
+    "challenges": [
+      "Strict imperial checkpoints & passports",
+      "Mountain passes across Zagros & Anatolia",
+      "Major river ferries (Tigris & Euphrates)",
+      "Arid stretches across northern Mesopotamia"
+    ],
+    "famousStops": [
+      {
+        "name": "Susa",
+        "location": "Khuzestan, Iran",
+        "significance": "Winter administrative capital of the Achaemenid Empire and eastern anchor of the highway."
+      },
+      {
+        "name": "Arbela (Erbil)",
+        "location": "Northern Iraq",
+        "significance": "Ancient Mesopotamian crossroads linking Persian mountain passes with Assyrian plains."
+      },
+      {
+        "name": "Nineveh / Nisibis",
+        "location": "Northern Mesopotamia",
+        "significance": "Key river-crossing stations guiding travelers westward toward Anatolia."
+      },
+      {
+        "name": "Cilician Gates",
+        "location": "Taurus Mountains, Turkey",
+        "significance": "Dramatic mountain pass connecting Syria and Cilicia to the Anatolian plateau."
+      },
+      {
+        "name": "Gordium",
+        "location": "Central Anatolia, Turkey",
+        "significance": "Historic Phrygian center guarding the highland stretch of the Royal Road."
+      },
+      {
+        "name": "Sardis",
+        "location": "Western Turkey",
+        "significance": "Former Lydian capital near the Aegean coast and western terminus of the Royal Road."
+      }
+    ],
+    "quickQuiz": [
+      {
+        "id": "royal-q1",
+        "question": "Which two cities anchored the eastern and western ends of the Persian Royal Road?",
+        "options": [
+          "Chang'an and Samarkand",
+          "Susa and Sardis",
+          "Timbuktu and Fez",
+          "Calicut and Venice"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reorganized under Darius I, the Royal Road ran roughly 2,699 km from Susa in Persia to Sardis in western Anatolia."
+      },
+      {
+        "id": "royal-q2",
+        "question": "Why was the Royal Road's relay system (angarium) revolutionary for ancient governance?",
+        "options": [
+          "It used steam locomotives across Anatolia",
+          "Fresh mounted couriers at 111 stations delivered dispatches in about 7–9 days",
+          "It operated exclusively by sea galleys",
+          "It banned all merchants from using roads"
+        ],
+        "correctIndex": 1,
+        "explanation": "Stationed horses and riders allowed imperial messages to cross ~2,700 km in roughly a week instead of three months on foot."
+      }
+    ]
+  }
+]
