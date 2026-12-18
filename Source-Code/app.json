@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Routevia: Historic Trade Routes",
-    "slug": "routevia",
+    "slug": "nikitha",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -28,6 +28,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ebf7f549-5dab-4807-8279-6c1089f5c826"
+      }
     }
   }
 }
